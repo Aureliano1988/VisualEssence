@@ -1,0 +1,1 @@
+Fixed problem with grids export. Added opportunity of modify&export region grids.

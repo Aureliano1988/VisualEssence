@@ -1,0 +1,486 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Essence_graphics.CBinaryReader" Collapsed="true">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAABQGACEAAAAABGAAoAAAABQAA8AAAoAAgAAAAAA=</HashCode>
+      <FileName>Adds\CBinaryReader.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CBinaryWriter" Collapsed="true">
+    <Position X="11" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAABAAAAAEAAACAwmFAIAgAABQCAAIAAIAiAAAAAAg=</HashCode>
+      <FileName>Adds\CBinaryWriter.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CustomGLControl" Collapsed="true">
+    <Position X="11" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Adds\CustomGLControl.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Supports" Collapsed="true">
+    <Position X="11" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Adds\GetColor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.MultiSelectTreeView" Collapsed="true">
+    <Position X="2.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAQCAAALAAAAQQAAAECAAACgAACAAAAAEAIigA=</HashCode>
+      <FileName>Adds\MultiSelectTreeView.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CInstruments" Collapsed="true">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>KIQAAAECAAAAAAAAAAgCAAQACAEACAAAAAAAIBAAAAE=</HashCode>
+      <FileName>Instruments\Adaptation.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Program" Collapsed="true">
+    <Position X="5.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.BinReaders" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAKgAAgAABAQAAACCAAAAACQAAAAgAAQgAAAAACA=</HashCode>
+      <FileName>StorageClass\BinaryReaders.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CStorage" Collapsed="true">
+    <Position X="9.25" Y="1.5" Width="1.5" />
+    <NestedTypes>
+      <Class Name="Essence_graphics.CStorage.Event" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CWell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.Schedule" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Windows\Schedule.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.Interpolate" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStorage.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.tXYZ" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CWell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.DateEvent" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CWell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CVector" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CVector.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CPicker" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStorage.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CWell" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CWell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CTable" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStorage.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CInitialProperty" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CProps.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CCell" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CCell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CVectors" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CVector.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CStreamline" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStreamline.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.Trajectories" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Windows\Trajectories.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.Group" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStorage.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CWellsOnStep" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CWell.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CEquil" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CStorage.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CDynamicProperty" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CDynamicProperty.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CGridInfo" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CGridInfo.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+      <Class Name="Essence_graphics.CStorage.CProps" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>StorageClass\CProps.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>QBAAgAAYCBAICBKAAITAwAQAAAAsAQEAqAKiBABAAio=</HashCode>
+      <FileName>StorageClass\CCell.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CGridFilter" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABABACAAAAIAAAAAAAAQAAAAAJAAACAAAEACAAAABAA=</HashCode>
+      <FileName>StorageClass\CGridFilter.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CFilters" Collapsed="true">
+    <Position X="12.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAACAAAAAAAAAAAAASAAIAAAAAAAEACAAAABAA=</HashCode>
+      <FileName>StorageClass\CGridFilter.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CIntersection" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAEAgA=</HashCode>
+      <FileName>StorageClass\CIntersection.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CMap" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEQAAAAAABCBQgAAEECAIAAAAAAAAIAQAIAgkAAEAgI=</HashCode>
+      <FileName>StorageClass\CMap.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.CVizualization" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAIAAQQABCiAAsAAgAACABgAUIAAAgARAQBAGQAkgA=</HashCode>
+      <FileName>StorageClass\CVizualization.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.FileStructure" Collapsed="true">
+    <Position X="12.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAKAoQAAAAIAQAgQIRgAEQAQAwBKBBABAAARoCAEIE=</HashCode>
+      <FileName>StorageClass\DataFileStructure.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Main_Form" Collapsed="true">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>f87jt/+W+y+7+v+Xv///79/3/f9z+///f/+vv//93v8=</HashCode>
+      <FileName>Windows\Main_Form.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.LogBox" Collapsed="true">
+    <Position X="12.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAACAAACAAABAAAACAAAACQAAIAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>Adds\LogBox.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.StatisticsControl" Collapsed="true">
+    <Position X="9.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BCAAACQAEGQAOBAAAACAAAACAAQAAAIAAAAAAAAgEgg=</HashCode>
+      <FileName>Adds\StatisticsControl.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.AdaptParams" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>Q4CAAAJEACQBgwCAAICEAAACAASIAEAACKCyEAAAkAA=</HashCode>
+      <FileName>Windows\AdaptParams.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.AdaptProcess" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAQZAYCEAQBQAAACAAAQCAAAAAAAAAIACAhBAAQI=</HashCode>
+      <FileName>Windows\AdaptProcess.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Brush" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>oAAAIAAAADCgRASAAgPARAACAIAJAKERAEISABIAgAA=</HashCode>
+      <FileName>Windows\Brush.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.BullEye_Request" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAACAACBAAAACAAAACAAAYAAAAAEAAAAAAAAA=</HashCode>
+      <FileName>Windows\BullEye_Request.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Cutoff" Collapsed="true">
+    <Position X="12.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEACgQDIUBIAAAACAgAACAAAEAACAAAAQAAAgggA=</HashCode>
+      <FileName>Windows\Cutoff.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.DataChartScreen" Collapsed="true">
+    <Position X="2.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>cQCIEggCWHOEQqBiQM6EkPoawYCsICxoYBYnA2wQFAU=</HashCode>
+      <FileName>Windows\DataChartScreen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.CProperty" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIEJAAAAQAAAAAAABAAAAAAAAAAFAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Windows\DataChartScreen.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.DataSet" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAACAAAAAAAACAAAACAAAYAAABAGACAAAAAAA=</HashCode>
+      <FileName>Windows\DataSet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.DiagSetup" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAABQAAQCAACBBAAACAAAACAAAAAgAAAQADAAAAAAA=</HashCode>
+      <FileName>Windows\DiagSetup.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Exam" Collapsed="true">
+    <Position X="7.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>efKfdgKKUCiASlkPiEinlGKXC6BiY0YuNlSGBxkBpEU=</HashCode>
+      <FileName>Windows\Exam.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.ExamSetup" Collapsed="true">
+    <Position X="9.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>9wCCAAAAACAEABiHAACAQAACEQRAMECBAEACAIABJAA=</HashCode>
+      <FileName>Windows\ExamSetup.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Export" Collapsed="true">
+    <Position X="11" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ADAAAAAAACAAIBAgAACAAAASAAg8AAAAMUAAQQAABgA=</HashCode>
+      <FileName>Windows\Export.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.FindWells" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAACAAAAAAABCBAAASAAAAAAAAMAAACAAAAgA=</HashCode>
+      <FileName>Windows\FindWells.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.forecast" Collapsed="true">
+    <Position X="2.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAIAVCACIAABAAgACAABACgAAgAEEAAAZCQBAAAAA=</HashCode>
+      <FileName>Windows\forecast.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.GridFilter" Collapsed="true">
+    <Position X="4" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAUCCAEAAAQIGAAAACAAAEAgBgSAijAAAABAA=</HashCode>
+      <FileName>Windows\GridFilter.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.GridImport" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAB4AAAAIHAAAAAAAQA=</HashCode>
+      <FileName>Windows\GridImport.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.HistogramPlot" Collapsed="true">
+    <Position X="7.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAEAAAACERABEQAACADAASAAAIAAAAEAAAAAGAAgA=</HashCode>
+      <FileName>Windows\HistogramPlot.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Interpolate" Collapsed="true">
+    <Position X="9.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAEACQAABAAQACAAJACAAgYAABBAGEAASABAgA=</HashCode>
+      <FileName>Windows\Interpolate.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.LoadFiles" Collapsed="true">
+    <Position X="11" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BABAAIRAACCAgBAQEADEAAADhQQAAgAAAEEDMqiAAAA=</HashCode>
+      <FileName>Windows\LoadFiles.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.PlotSetup" Collapsed="true">
+    <Position X="4" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>/xCqAAEgEWwgYFoWAKKiDAxyDAQ4AgACAHIwhgBHBDQ=</HashCode>
+      <FileName>Windows\PlotSetup.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Reduce_Request" Collapsed="true">
+    <Position X="7.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAACAACBAAEACAAAACAAAYAAAAEEAAAAIAAAA=</HashCode>
+      <FileName>Windows\Reduce_Request.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Rename_Form" Collapsed="true">
+    <Position X="9.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAACAAAACAAgAAAQAkAAAAAQAAAA=</HashCode>
+      <FileName>Windows\Rename_Form.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Restore_Request" Collapsed="true">
+    <Position X="12.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAACBAAAACAAAACAAAYAAAAEEAAAAAAAAA=</HashCode>
+      <FileName>Windows\Restore_Request.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Sector" Collapsed="true">
+    <Position X="0.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACACAAEAACAAABAAAgCAAQBCIMA4ABGAEHAMIAAQAgA=</HashCode>
+      <FileName>Windows\Sector.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.SectorFolderSelector" Collapsed="true">
+    <Position X="2.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAA4AAAAEEAAAIAAAAA=</HashCode>
+      <FileName>Windows\SectorFolderSelector.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Setups" Collapsed="true">
+    <Position X="5.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAYAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Windows\Setups.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.SL_Request" Collapsed="true">
+    <Position X="7.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAACAAAACAAAYAAAAEGAAAAACAgA=</HashCode>
+      <FileName>Windows\SL_Request.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.Tables" Collapsed="true">
+    <Position X="12.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QYgAAhAAMHUIRh0CCBOAAAoWJCAYJBCEMAoDQAAYAQI=</HashCode>
+      <FileName>Windows\Tables.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.TestingRange" Collapsed="true">
+    <Position X="0.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAABAAAA=</HashCode>
+      <FileName>Windows\TestingRange.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.VectorsChecking" Collapsed="true">
+    <Position X="2.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAQCAAJAAAAACAAAACAAAAAgAEAAABIAAAAAA=</HashCode>
+      <FileName>Windows\VectorsChecking.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.WellEvents" Collapsed="true">
+    <Position X="4" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAIAACAACAAAAACAAAACAgA4AAABABACAAAIAAA=</HashCode>
+      <FileName>Windows\WellEvents.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Windows.WellFilter" Collapsed="true">
+    <Position X="5.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABYAAAADACAAAAIgigQwACQAACgAAAAAICAAAACCA=</HashCode>
+      <FileName>Windows\WellFilter.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Properties.Resources" Collapsed="true">
+    <Position X="11" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAgAAAEAAAIAAAABMAAAASgAACABAAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.Properties.Settings" Collapsed="true">
+    <Position X="4" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAEAAICBgCAABAAAAAAQAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Essence_graphics.StorageClass.WellPair" Collapsed="true">
+    <Position X="7.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAACAAAAACA=</HashCode>
+      <FileName>StorageClass\WellPair.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Windows.Forms.Form" Collapsed="true">
+    <Position X="15.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Struct Name="Essence_graphics.CHeader" Collapsed="true">
+    <Position X="0.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Adds\CBinaryReader.cs</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

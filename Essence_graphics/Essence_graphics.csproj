@@ -1,0 +1,568 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F693BEB8-5A80-46CD-9A80-C18C88CF245B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Essence_graphics</RootNamespace>
+    <AssemblyName>Essence_graphics</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>D:\VE\Visual Essence\published\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ProductName>Visual Essence</ProductName>
+    <PublisherName>СИАМ-Инжиниринг</PublisherName>
+    <WebPage>publish.htm</WebPage>
+    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
+    <ApplicationRevision>9</ApplicationRevision>
+    <ApplicationVersion>2.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ApplicationIcon>ZNV.ICO</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>EEC60ED520217D17022AEFA8FC0D79841C7842A6</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Essence_graphics_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BytesRoad.Net.Ftp">
+      <HintPath>..\BytesRoad.NetSuit_2_0\Bin\BytesRoad.Net.Ftp.dll</HintPath>
+    </Reference>
+    <Reference Include="BytesRoad.Net.Sockets">
+      <HintPath>..\BytesRoad.NetSuit_2_0\Bin\BytesRoad.Net.Sockets.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>dlls\OpenTK.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK.GLControl, Version=1.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>dlls\OpenTK.GLControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZedGraph">
+      <HintPath>dlls\ZedGraph.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Adds\CustomGLControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Adds\GetColor.cs" />
+    <Compile Include="Adds\CBinaryWriter.cs" />
+    <Compile Include="Instruments\Adaptation.cs" />
+    <Compile Include="Instruments\CCutOFF.cs" />
+    <Compile Include="Instruments\CInstruments.cs" />
+    <Compile Include="Instruments\CutValues.cs" />
+    <Compile Include="Instruments\Erase.cs" />
+    <Compile Include="Instruments\Fill.cs" />
+    <Compile Include="Instruments\Interpolate.cs" />
+    <Compile Include="Instruments\Kriging.cs" />
+    <Compile Include="Instruments\Noise.cs" />
+    <Compile Include="Instruments\SectorExporter.cs" />
+    <Compile Include="Instruments\Smooth.cs" />
+    <Compile Include="StorageClass\BinaryReaders.cs" />
+    <Compile Include="Adds\CBinaryReader.cs" />
+    <Compile Include="StorageClass\CDynamicProperty.cs" />
+    <Compile Include="StorageClass\CGridFilter.cs" />
+    <Compile Include="StorageClass\CGridInfo.cs" />
+    <Compile Include="StorageClass\CIntersection.cs" />
+    <Compile Include="StorageClass\CMap.cs" />
+    <Compile Include="StorageClass\CProps.cs" />
+    <Compile Include="StorageClass\CStreamline.cs" />
+    <Compile Include="StorageClass\CStreamLineMatrix.cs" />
+    <Compile Include="StorageClass\CVector.cs" />
+    <Compile Include="StorageClass\DataFileStructure.cs" />
+    <Compile Include="StorageClass\CVizualization.cs" />
+    <Compile Include="StorageClass\WellPair.cs" />
+    <Compile Include="Windows\AdaptParams.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\AdaptParams.Designer.cs">
+      <DependentUpon>AdaptParams.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\AdaptProcess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\AdaptProcess.Designer.cs">
+      <DependentUpon>AdaptProcess.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Brush.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Brush.Designer.cs">
+      <DependentUpon>Brush.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\BullEye_Request.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\BullEye_Request.Designer.cs">
+      <DependentUpon>BullEye_Request.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Cutoff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Cutoff.Designer.cs">
+      <DependentUpon>Cutoff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\DataChartScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\DataChartScreen.Designer.cs" />
+    <Compile Include="Windows\DataSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\DataSet.Designer.cs">
+      <DependentUpon>DataSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\DiagSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\DiagSetup.Designer.cs">
+      <DependentUpon>DiagSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Exam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Exam.Designer.cs">
+      <DependentUpon>Exam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\ExamSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\ExamSetup.Designer.cs">
+      <DependentUpon>ExamSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Export.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Export.Designer.cs">
+      <DependentUpon>Export.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\FindWells.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\FindWells.Designer.cs">
+      <DependentUpon>FindWells.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\forecast.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\forecast.Designer.cs">
+      <DependentUpon>forecast.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\GridFilter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\GridFilter.Designer.cs">
+      <DependentUpon>GridFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\GridImport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\GridImport.Designer.cs">
+      <DependentUpon>GridImport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Adds\LogBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Adds\LogBox.Designer.cs">
+      <DependentUpon>LogBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Adds\StatisticsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Adds\StatisticsControl.Designer.cs">
+      <DependentUpon>StatisticsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\HistogramPlot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\HistogramPlot.Designer.cs">
+      <DependentUpon>HistogramPlot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Interpolate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Interpolate.Designer.cs">
+      <DependentUpon>Interpolate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\LoadFiles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\LoadFiles.Designer.cs">
+      <DependentUpon>LoadFiles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\PlotSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\PlotSetup.Designer.cs">
+      <DependentUpon>PlotSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Schedule.cs" />
+    <Compile Include="Windows\Sector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Sector.Designer.cs">
+      <DependentUpon>Sector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SectorFolderSelector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\SectorFolderSelector.Designer.cs">
+      <DependentUpon>SectorFolderSelector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\SL_Request.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\SL_Request.Designer.cs">
+      <DependentUpon>SL_Request.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Tables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Tables.Designer.cs">
+      <DependentUpon>Tables.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\TestingRange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\TestingRange.Designer.cs">
+      <DependentUpon>TestingRange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Rename_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Rename_Form.Designer.cs">
+      <DependentUpon>Rename_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Reduce_Request.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Reduce_Request.Designer.cs">
+      <DependentUpon>Reduce_Request.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Restore_Request.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Restore_Request.Designer.cs">
+      <DependentUpon>Restore_Request.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Setups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Setups.Designer.cs">
+      <DependentUpon>Setups.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\Main_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\Main_Form.Designer.cs">
+      <DependentUpon>Main_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StorageClass\CCell.cs" />
+    <Compile Include="StorageClass\CWell.cs" />
+    <Compile Include="Instruments\BullEye.cs" />
+    <Compile Include="Instruments\Restore.cs" />
+    <Compile Include="Instruments\Reduce.cs" />
+    <Compile Include="StorageClass\CStorage.cs" />
+    <Compile Include="StorageClass\RecalculateMaps.cs" />
+    <Compile Include="Adds\MultiSelectTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Adds\Supports.cs" />
+    <Compile Include="Windows\Trajectories.cs" />
+    <Compile Include="Windows\VectorsChecking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\VectorsChecking.Designer.cs">
+      <DependentUpon>VectorsChecking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\WellEvents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\WellEvents.Designer.cs">
+      <DependentUpon>WellEvents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Windows\WellFilter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Windows\WellFilter.Designer.cs">
+      <DependentUpon>WellFilter.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Windows\AdaptParams.resx">
+      <DependentUpon>AdaptParams.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\AdaptProcess.resx">
+      <DependentUpon>AdaptProcess.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Brush.resx">
+      <DependentUpon>Brush.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\BullEye_Request.resx">
+      <DependentUpon>BullEye_Request.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Cutoff.resx">
+      <DependentUpon>Cutoff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\DataChartScreen.resx">
+      <DependentUpon>DataChartScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\DataSet.resx">
+      <DependentUpon>DataSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\DiagSetup.resx">
+      <DependentUpon>DiagSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Exam.resx">
+      <DependentUpon>Exam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\ExamSetup.resx">
+      <DependentUpon>ExamSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Export.resx">
+      <DependentUpon>Export.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\FindWells.resx">
+      <DependentUpon>FindWells.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\forecast.resx">
+      <DependentUpon>forecast.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\GridFilter.resx">
+      <DependentUpon>GridFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\GridImport.resx">
+      <DependentUpon>GridImport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Adds\LogBox.resx">
+      <DependentUpon>LogBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Adds\StatisticsControl.resx">
+      <DependentUpon>StatisticsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\HistogramPlot.resx">
+      <DependentUpon>HistogramPlot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Interpolate.resx">
+      <DependentUpon>Interpolate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\LoadFiles.resx">
+      <DependentUpon>LoadFiles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\PlotSetup.resx">
+      <DependentUpon>PlotSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Sector.resx">
+      <DependentUpon>Sector.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\SectorFolderSelector.resx">
+      <DependentUpon>SectorFolderSelector.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\SL_Request.resx">
+      <DependentUpon>SL_Request.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Tables.resx">
+      <DependentUpon>Tables.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\TestingRange.resx">
+      <DependentUpon>TestingRange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Rename_Form.resx">
+      <DependentUpon>Rename_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Reduce_Request.resx">
+      <DependentUpon>Reduce_Request.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Restore_Request.resx">
+      <DependentUpon>Restore_Request.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Setups.resx">
+      <DependentUpon>Setups.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\Main_Form.resx">
+      <DependentUpon>Main_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Adds\MultiSelectTreeView.resx">
+      <DependentUpon>MultiSelectTreeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Windows\VectorsChecking.resx">
+      <DependentUpon>VectorsChecking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\WellEvents.resx">
+      <DependentUpon>WellEvents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Windows\WellFilter.resx">
+      <DependentUpon>WellFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="Essence_graphics_TemporaryKey.pfx" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\DataSources\BytesRoad.Net.Sockets.NetworkStreamEx.datasource" />
+    <None Include="Properties\DataSources\BytesRoad.Net.Sockets.SockErrors.datasource" />
+    <None Include="Properties\DataSources\BytesRoad.Net.Sockets.SocketEx.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="last.ico" />
+    <Content Include="logo.ico" />
+    <Content Include="Resources\BTR_palette.tif" />
+    <Content Include="ZNV.ICO" />
+    <None Include="Resources\BTR_palette_invert.tif" />
+    <Content Include="Resources\HSV_palette.tif" />
+    <None Include="Resources\HSV_palette_invert.tif" />
+    <None Include="Resources\no.png" />
+    <None Include="Resources\Trust.png" />
+    <None Include="Resources\noise.jpg" />
+    <None Include="Resources\scissors.png" />
+    <Content Include="steam.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

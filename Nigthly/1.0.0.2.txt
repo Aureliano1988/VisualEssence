@@ -1,0 +1,1 @@
+Added message about new version. Fixed some problems with cells checking (out of model, empty)
